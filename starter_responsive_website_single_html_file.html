@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MNMLST — Upcoming Clothing Brand</title>
+  <meta name="description" content="Official website of MNMLST, an upcoming fashion brand bringing bold, modern clothing to South Africa and beyond." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0b0d12;
+      --panel: #121621;
+      --muted: #a6b0c3;
+      --text: #e9eefc;
+      --brand: #ec4899;  /* pink brand */
+      --brand-600: #db2777;
+      --accent: #8b5cf6; /* purple accent */
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --ring: 0 0 0 3px rgba(236,72,153,.35);
+      color-scheme: dark;
+    }
+    body.light{
+      --bg: #f7f8fc;
+      --panel: #ffffff;
+      --muted: #4b5563;
+      --text: #0b1220;
+      --brand: #db2777;
+      --brand-600: #be185d;
+      --accent: #7c3aed;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:var(--bg); color:var(--text); font-family:Inter, sans-serif; line-height:1.6}
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{max-width:1100px; margin:auto; padding:0 1.2rem}
+    .btn{display:inline-flex; align-items:center; justify-content:center; border:none; padding:.9rem 1.1rem; border-radius:12px; font-weight:600; background:var(--brand); color:#fff; cursor:pointer}
+    .btn:hover{background:var(--brand-600)}
+    header{position:sticky; top:0; z-index:50; backdrop-filter:blur(10px); background:rgba(0,0,0,.5);}
+    .nav{display:flex; justify-content:space-between; align-items:center; padding:.8rem 0}
+    .brand{display:flex; align-items:center; gap:.6rem; font-weight:800; font-size:1.2rem}
+    .logo{width:36px; height:36px; border-radius:10px; background:linear-gradient(135deg,var(--brand),var(--accent)); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:800}
+    .nav ul{display:flex; gap:1rem; list-style:none; margin:0; padding:0}
+    .nav a{padding:.5rem .7rem; border-radius:10px; color:var(--muted); font-weight:600}
+    .nav a:hover, .nav a.active{color:var(--text); background:rgba(255,255,255,.06)}
+    .hero{padding:80px 0; text-align:center}
+    .hero h1{font-size:clamp(2.5rem, 6vw, 3.5rem); margin:0 0 1rem}
+    .hero p{font-size:1.1rem; max-width:600px; margin:0 auto 1.2rem; color:var(--muted)}
+    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+    @media(max-width:900px){.grid-3{grid-template-columns:1fr}}
+    .card{background:var(--panel); padding:1.2rem; border-radius:16px; text-align:center; border:1px solid rgba(255,255,255,.06)}
+    .section{padding:80px 0}
+    .products{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+    @media(max-width:900px){.products{grid-template-columns:1fr}}
+    .products img{border-radius:14px; height:280px; object-fit:cover}
+    footer{padding:30px 0; border-top:1px solid rgba(255,255,255,.06); text-align:center; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><div class="logo">S</div> MNMLST</div>
+      <nav>
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero container">
+    <h1>MNMLST</h1>
+    <p>Be bold. Be modern. Minimalist Fashion Maximised. MNMLST is an upcoming South African clothing brand redefining streetwear and sustainable minimal fashion.</p>
+    <a href="#collection" class="btn">Explore Collection</a>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>MNMLST was born out of a passion for creativity and culture. Our mission is to empower the youth with bold, comfortable, and sustainable clothing that speaks individuality. We design with a fusion of simple and modern fashion trends, ensuring every piece tells a story.</p>
+    </div>
+  </section>
+
+  <section id="collection" class="section">
+    <div class="container">
+      <h2>Upcoming Collection</h2>
+      <p>Here’s a sneak peek of our first drop.</p>
+      <div class="products">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1520975698519-59c5aa7cdc6d?q=80&w=800" alt="Streetwear hoodie" />
+          <h3>Urban Hoodie</h3>
+          <p>Soft cotton hoodie with bold graphics and sustainable fabric.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1521336575822-6da63fb45455?q=80&w=800" alt="Graphic T-shirt" />
+          <h3>Graphic Tee</h3>
+          <p>Bold printed T-shirt representing youth culture and freedom.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1520975698519-59c5aa7cdc6d?q=80&w=800" alt="Jorts" />
+          <h3>Jorts</h3>
+          <p>Soft cotton hoodie with bold graphics and sustainable fabric.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1520975698519-59c5aa7cdc6d?q=80&w=800" alt="Track suit" />
+          <h3>Track suit set</h3>
+          <p>Soft cotton track suit with bold graphics and sustainable fabric.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Stay in Touch</h2>
+      <p>Be the first to know when we launch! Sign up for updates.</p>
+      <form class="card" style="max-width:500px; margin:auto">
+        <input type="email" placeholder="Enter your email" required style="padding:1rem; border-radius:12px; border:none; margin-bottom:1rem; width:100%">
+        <button class="btn" type="submit">Notify Me</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> MNMLST Clothing. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
